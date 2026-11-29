@@ -19,12 +19,12 @@ on:
         description: 'openwrt-nss-edma commit/branch (empty = latest c3po-tag-8021q)'
         required: false
         default: ''
-      make_release: false
+      make_release:
         description: 'Publish a GitHub release with the images'
         type: boolean
         required: false
         default: true
-      prepare_only: false
+      prepare_only:
         description: 'Stop after the tree is prepared and verified (no build)'
         type: boolean
         required: false
